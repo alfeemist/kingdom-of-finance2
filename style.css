@@ -4,3 +4,4 @@ body{background:#22231f}main{padding-bottom:calc(40px + env(safe-area-inset-bott
 .gauge input,.gauge select{display:block;width:100%;min-width:0;max-width:100%}.gauge input[type=checkbox]{display:inline;width:auto}.row>*{min-width:0}.row button{padding:7px}.gauge{overflow:hidden}
 
 header{font-size:26px;font-family:serif;letter-spacing:2px}section,.gauge,button,input,select,textarea,.datebox{border-radius:5px}section{padding:14px}nav button{font-size:13px}h1,h2,h3{font-weight:500} .hero{border-radius:5px;max-height:210px;aspect-ratio: 2.6;object-fit:cover}.bar{height:9px;padding:0;border:0}.big{font-variant-numeric:tabular-nums}button.active{border-color:#c4b38c}
+.auth button{width:100%;min-height:44px}.auth label{font-size:14px;margin-top:14px}.auth .error:empty{display:none}.auth .error{font-size:14px}.auth h1,.auth h2{font-size:20px}
