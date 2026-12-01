@@ -8,3 +8,5 @@ header{font-size:26px;font-family:serif;letter-spacing:2px}section,.gauge,button
 input,select,textarea{box-sizing:border-box;max-width:100%;min-width:0}input[type=date],input[type=time]{width:100%;min-width:0}.thumb{width:72px;height:90px;object-fit:contain;vertical-align:middle;margin-right:8px}.documentImage{width:100%;height:auto}dialog{max-width:94vw;max-height:90vh;overflow:auto;background:#22231f;color:#e4d8b9;border:1px solid #625c4c}#batchPreview button{display:block;max-width:100%;overflow-wrap:anywhere}
 
 .scan-candidate{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding:10px;margin:8px 0}.scan-candidate>label,.scan-candidate>small,.scan-candidate>[data-field=n]{grid-column:1/-1}.scan-candidate input,.scan-candidate select{margin:0;padding:7px}.scan-candidate small{overflow-wrap:anywhere}
+
+.scan-candidate>input[type=date],.scan-candidate>input[type=time]{grid-column:1/-1;display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;-webkit-appearance:none;appearance:none}.scan-candidate input::-webkit-date-and-time-value{text-align:left;min-height:1.2em}.scan-candidate>*{min-width:0}
