@@ -10,3 +10,5 @@ input,select,textarea{box-sizing:border-box;max-width:100%;min-width:0}input[typ
 .scan-candidate{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding:10px;margin:8px 0}.scan-candidate>label,.scan-candidate>small,.scan-candidate>[data-field=n]{grid-column:1/-1}.scan-candidate input,.scan-candidate select{margin:0;padding:7px}.scan-candidate small{overflow-wrap:anywhere}
 
 .scan-candidate>input[type=date],.scan-candidate>input[type=time]{grid-column:1/-1;display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;-webkit-appearance:none;appearance:none}.scan-candidate input::-webkit-date-and-time-value{text-align:left;min-height:1.2em}.scan-candidate>*{min-width:0}
+
+#ocrDebug{max-width:100%;overflow:hidden}#debugLog{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}#debugImages img{display:block;max-width:100%;height:auto;background:white}#debugVersion{overflow-wrap:anywhere}
